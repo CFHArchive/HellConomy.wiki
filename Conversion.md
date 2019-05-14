@@ -1,5 +1,5 @@
 # About
-HellConomy offers conversion from 33 other economy plugins through the Conversion Module.
+HellConomy offers conversion from 35 other economy plugins through the Conversion Module.
 
 # How to Convert from The New Economy
 Conversion from The New Economy is not the same as below. Instead, use /tne extract with TNE running, and then use /account import with HellConomy running.
